@@ -18,8 +18,8 @@
 
 | Name | Affiliation |
 |---|---|
-| **Rajarshi Ray** | Tampere University Finland |
-| **_Name_** | _Affiliation_ |
+| **Rajarshi Ray** | Tampere University, Finland |
+| **Yunseon Lee** | University of Helsinki, Finland|
 
 ## 📌 Overview
 
